@@ -1,0 +1,612 @@
+{
+  "provenance": "Original notebook outputs; no independent retraining. The original weights and Google News vectors are missing.",
+  "statistical": {
+    "unigram": {
+      "alpha": 0.7,
+      "test_perplexity": 887.2171768522533,
+      "validation_grid": [
+        [
+          0.1,
+          917.0076766669678
+        ],
+        [
+          0.3,
+          900.1296324529577
+        ],
+        [
+          0.5,
+          893.4194955441861
+        ],
+        [
+          0.7,
+          889.7945199822545
+        ],
+        [
+          5,
+          913.5487619671057
+        ],
+        [
+          10,
+          975.714041421115
+        ]
+      ]
+    },
+    "bigram": {
+      "discount": 0.75,
+      "test_perplexity": 434.14728677091153,
+      "validation_grid": [
+        [
+          0.3,
+          485.97010376914204
+        ],
+        [
+          0.5,
+          460.6118965941788
+        ],
+        [
+          0.75,
+          454.0389983053148
+        ],
+        [
+          0.9,
+          465.12899897631456
+        ]
+      ]
+    },
+    "trigram": {
+      "discount": 0.75,
+      "test_perplexity": 166.5475530610989,
+      "validation_grid": [
+        [
+          0.3,
+          183.82320712174308
+        ],
+        [
+          0.5,
+          171.77980742032005
+        ],
+        [
+          0.75,
+          169.53745434784113
+        ],
+        [
+          0.9,
+          177.5844156235063
+        ]
+      ]
+    }
+  },
+  "neural": {
+    "context_1": {
+      "test_perplexity": 167.35099037767912,
+      "hidden_widths": [
+        200,
+        200
+      ]
+    },
+    "context_2": {
+      "test_perplexity": 100.42265955816754,
+      "hidden_widths": [
+        400,
+        400
+      ]
+    },
+    "context_3": {
+      "test_perplexity": 63.643848176116705,
+      "hidden_widths": [
+        750,
+        750,
+        750
+      ]
+    },
+    "epochs": 15,
+    "learning_rate": 0.001,
+    "embedding": "Google News Word2Vec 300",
+    "epoch_history_printed": {
+      "1": [
+        {
+          "epoch": 1,
+          "training": {
+            "loss_printed": 5.5622,
+            "perplexity_printed": 260.39
+          },
+          "validation": {
+            "loss_printed": 5.166,
+            "perplexity_printed": 175.2208
+          }
+        },
+        {
+          "epoch": 2,
+          "training": {
+            "loss_printed": 5.3338,
+            "perplexity_printed": 207.2182
+          },
+          "validation": {
+            "loss_printed": 5.1112,
+            "perplexity_printed": 165.864
+          }
+        },
+        {
+          "epoch": 3,
+          "training": {
+            "loss_printed": 5.2809,
+            "perplexity_printed": 196.5417
+          },
+          "validation": {
+            "loss_printed": 5.0857,
+            "perplexity_printed": 161.696
+          }
+        },
+        {
+          "epoch": 4,
+          "training": {
+            "loss_printed": 5.2645,
+            "perplexity_printed": 193.3411
+          },
+          "validation": {
+            "loss_printed": 5.1007,
+            "perplexity_printed": 164.1347
+          }
+        },
+        {
+          "epoch": 5,
+          "training": {
+            "loss_printed": 5.261,
+            "perplexity_printed": 192.6676
+          },
+          "validation": {
+            "loss_printed": 5.0987,
+            "perplexity_printed": 163.8028
+          }
+        },
+        {
+          "epoch": 6,
+          "training": {
+            "loss_printed": 5.2497,
+            "perplexity_printed": 190.5024
+          },
+          "validation": {
+            "loss_printed": 5.087,
+            "perplexity_printed": 161.8982
+          }
+        },
+        {
+          "epoch": 7,
+          "training": {
+            "loss_printed": 5.2433,
+            "perplexity_printed": 189.2846
+          },
+          "validation": {
+            "loss_printed": 5.0895,
+            "perplexity_printed": 162.3153
+          }
+        },
+        {
+          "epoch": 8,
+          "training": {
+            "loss_printed": 5.2347,
+            "perplexity_printed": 187.6748
+          },
+          "validation": {
+            "loss_printed": 5.0849,
+            "perplexity_printed": 161.5632
+          }
+        },
+        {
+          "epoch": 9,
+          "training": {
+            "loss_printed": 5.2301,
+            "perplexity_printed": 186.8149
+          },
+          "validation": {
+            "loss_printed": 5.0879,
+            "perplexity_printed": 162.0443
+          }
+        },
+        {
+          "epoch": 10,
+          "training": {
+            "loss_printed": 5.2251,
+            "perplexity_printed": 185.8838
+          },
+          "validation": {
+            "loss_printed": 5.0864,
+            "perplexity_printed": 161.8079
+          }
+        },
+        {
+          "epoch": 11,
+          "training": {
+            "loss_printed": 5.2228,
+            "perplexity_printed": 185.462
+          },
+          "validation": {
+            "loss_printed": 5.1054,
+            "perplexity_printed": 164.9077
+          }
+        },
+        {
+          "epoch": 12,
+          "training": {
+            "loss_printed": 5.22,
+            "perplexity_printed": 184.9313
+          },
+          "validation": {
+            "loss_printed": 5.1059,
+            "perplexity_printed": 164.9951
+          }
+        },
+        {
+          "epoch": 13,
+          "training": {
+            "loss_printed": 5.2187,
+            "perplexity_printed": 184.7028
+          },
+          "validation": {
+            "loss_printed": 5.1093,
+            "perplexity_printed": 165.5588
+          }
+        },
+        {
+          "epoch": 14,
+          "training": {
+            "loss_printed": 5.2161,
+            "perplexity_printed": 184.2225
+          },
+          "validation": {
+            "loss_printed": 5.1063,
+            "perplexity_printed": 165.0585
+          }
+        },
+        {
+          "epoch": 15,
+          "training": {
+            "loss_printed": 5.2169,
+            "perplexity_printed": 184.3552
+          },
+          "validation": {
+            "loss_printed": 5.1091,
+            "perplexity_printed": 165.5289
+          }
+        }
+      ],
+      "2": [
+        {
+          "epoch": 1,
+          "training": {
+            "loss_printed": 5.264,
+            "perplexity_printed": 193.2592
+          },
+          "validation": {
+            "loss_printed": 4.7968,
+            "perplexity_printed": 121.1222
+          }
+        },
+        {
+          "epoch": 2,
+          "training": {
+            "loss_printed": 4.9414,
+            "perplexity_printed": 139.9699
+          },
+          "validation": {
+            "loss_printed": 4.7088,
+            "perplexity_printed": 110.9195
+          }
+        },
+        {
+          "epoch": 3,
+          "training": {
+            "loss_printed": 4.859,
+            "perplexity_printed": 128.8959
+          },
+          "validation": {
+            "loss_printed": 4.6666,
+            "perplexity_printed": 106.3324
+          }
+        },
+        {
+          "epoch": 4,
+          "training": {
+            "loss_printed": 4.8164,
+            "perplexity_printed": 123.5204
+          },
+          "validation": {
+            "loss_printed": 4.6479,
+            "perplexity_printed": 104.3651
+          }
+        },
+        {
+          "epoch": 5,
+          "training": {
+            "loss_printed": 4.7948,
+            "perplexity_printed": 120.8851
+          },
+          "validation": {
+            "loss_printed": 4.6477,
+            "perplexity_printed": 104.3487
+          }
+        },
+        {
+          "epoch": 6,
+          "training": {
+            "loss_printed": 4.7674,
+            "perplexity_printed": 117.6186
+          },
+          "validation": {
+            "loss_printed": 4.6276,
+            "perplexity_printed": 102.2686
+          }
+        },
+        {
+          "epoch": 7,
+          "training": {
+            "loss_printed": 4.7441,
+            "perplexity_printed": 114.9075
+          },
+          "validation": {
+            "loss_printed": 4.6154,
+            "perplexity_printed": 101.0282
+          }
+        },
+        {
+          "epoch": 8,
+          "training": {
+            "loss_printed": 4.7223,
+            "perplexity_printed": 112.4233
+          },
+          "validation": {
+            "loss_printed": 4.6171,
+            "perplexity_printed": 101.196
+          }
+        },
+        {
+          "epoch": 9,
+          "training": {
+            "loss_printed": 4.7063,
+            "perplexity_printed": 110.6418
+          },
+          "validation": {
+            "loss_printed": 4.6057,
+            "perplexity_printed": 100.0513
+          }
+        },
+        {
+          "epoch": 10,
+          "training": {
+            "loss_printed": 4.694,
+            "perplexity_printed": 109.2852
+          },
+          "validation": {
+            "loss_printed": 4.6139,
+            "perplexity_printed": 100.8757
+          }
+        },
+        {
+          "epoch": 11,
+          "training": {
+            "loss_printed": 4.6835,
+            "perplexity_printed": 108.1425
+          },
+          "validation": {
+            "loss_printed": 4.6118,
+            "perplexity_printed": 100.6613
+          }
+        },
+        {
+          "epoch": 12,
+          "training": {
+            "loss_printed": 4.6752,
+            "perplexity_printed": 107.2512
+          },
+          "validation": {
+            "loss_printed": 4.6131,
+            "perplexity_printed": 100.7917
+          }
+        },
+        {
+          "epoch": 13,
+          "training": {
+            "loss_printed": 4.668,
+            "perplexity_printed": 106.4819
+          },
+          "validation": {
+            "loss_printed": 4.6024,
+            "perplexity_printed": 99.722
+          }
+        },
+        {
+          "epoch": 14,
+          "training": {
+            "loss_printed": 4.6602,
+            "perplexity_printed": 105.6525
+          },
+          "validation": {
+            "loss_printed": 4.6393,
+            "perplexity_printed": 103.4702
+          }
+        },
+        {
+          "epoch": 15,
+          "training": {
+            "loss_printed": 4.6573,
+            "perplexity_printed": 105.3558
+          },
+          "validation": {
+            "loss_printed": 4.5995,
+            "perplexity_printed": 99.4377
+          }
+        }
+      ],
+      "3": [
+        {
+          "epoch": 1,
+          "training": {
+            "loss_printed": 5.0702,
+            "perplexity_printed": 159.2132
+          },
+          "validation": {
+            "loss_printed": 4.5274,
+            "perplexity_printed": 92.5217
+          }
+        },
+        {
+          "epoch": 2,
+          "training": {
+            "loss_printed": 4.5409,
+            "perplexity_printed": 93.7759
+          },
+          "validation": {
+            "loss_printed": 4.3592,
+            "perplexity_printed": 78.1979
+          }
+        },
+        {
+          "epoch": 3,
+          "training": {
+            "loss_printed": 4.3483,
+            "perplexity_printed": 77.3467
+          },
+          "validation": {
+            "loss_printed": 4.2768,
+            "perplexity_printed": 72.0094
+          }
+        },
+        {
+          "epoch": 4,
+          "training": {
+            "loss_printed": 4.2226,
+            "perplexity_printed": 68.2082
+          },
+          "validation": {
+            "loss_printed": 4.2346,
+            "perplexity_printed": 69.0335
+          }
+        },
+        {
+          "epoch": 5,
+          "training": {
+            "loss_printed": 4.1278,
+            "perplexity_printed": 62.041
+          },
+          "validation": {
+            "loss_printed": 4.2058,
+            "perplexity_printed": 67.0767
+          }
+        },
+        {
+          "epoch": 6,
+          "training": {
+            "loss_printed": 4.0547,
+            "perplexity_printed": 57.6696
+          },
+          "validation": {
+            "loss_printed": 4.1909,
+            "perplexity_printed": 66.0817
+          }
+        },
+        {
+          "epoch": 7,
+          "training": {
+            "loss_printed": 3.997,
+            "perplexity_printed": 54.4357
+          },
+          "validation": {
+            "loss_printed": 4.176,
+            "perplexity_printed": 65.1023
+          }
+        },
+        {
+          "epoch": 8,
+          "training": {
+            "loss_printed": 3.9482,
+            "perplexity_printed": 51.8429
+          },
+          "validation": {
+            "loss_printed": 4.1669,
+            "perplexity_printed": 64.5134
+          }
+        },
+        {
+          "epoch": 9,
+          "training": {
+            "loss_printed": 3.9055,
+            "perplexity_printed": 49.6759
+          },
+          "validation": {
+            "loss_printed": 4.1625,
+            "perplexity_printed": 64.2291
+          }
+        },
+        {
+          "epoch": 10,
+          "training": {
+            "loss_printed": 3.8686,
+            "perplexity_printed": 47.8766
+          },
+          "validation": {
+            "loss_printed": 4.1599,
+            "perplexity_printed": 64.0669
+          }
+        },
+        {
+          "epoch": 11,
+          "training": {
+            "loss_printed": 3.8378,
+            "perplexity_printed": 46.4226
+          },
+          "validation": {
+            "loss_printed": 4.1582,
+            "perplexity_printed": 63.9533
+          }
+        },
+        {
+          "epoch": 12,
+          "training": {
+            "loss_printed": 3.808,
+            "perplexity_printed": 45.061
+          },
+          "validation": {
+            "loss_printed": 4.159,
+            "perplexity_printed": 64.0071
+          }
+        },
+        {
+          "epoch": 13,
+          "training": {
+            "loss_printed": 3.7819,
+            "perplexity_printed": 43.9007
+          },
+          "validation": {
+            "loss_printed": 4.164,
+            "perplexity_printed": 64.3267
+          }
+        },
+        {
+          "epoch": 14,
+          "training": {
+            "loss_printed": 3.7588,
+            "perplexity_printed": 42.8966
+          },
+          "validation": {
+            "loss_printed": 4.1622,
+            "perplexity_printed": 64.2155
+          }
+        },
+        {
+          "epoch": 15,
+          "training": {
+            "loss_printed": 3.7386,
+            "perplexity_printed": 42.0372
+          },
+          "validation": {
+            "loss_printed": 4.1625,
+            "perplexity_printed": 64.2312
+          }
+        }
+      ]
+    }
+  },
+  "legacy_vocab_size": 9698,
+  "completion_rows": 99,
+  "caution": "Original probability calculations and vocabularies differ; original neural context names count preceding words, not total n-gram order. Exact duplicates across splits and dropped partial batches undermine direct comparison. Historical metrics are not a validated benchmark."
+}

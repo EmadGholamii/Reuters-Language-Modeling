@@ -1,0 +1,125 @@
+{
+  "dataset": "supplied Reuters split, corrected statistical experiment",
+  "deduplicate": true,
+  "split_audit": {
+    "train": {
+      "original_documents": 8550,
+      "kept_documents": 8465,
+      "duplicates_removed": 85,
+      "blank_removed": 0,
+      "sentences": 46624,
+      "tokens": 1083318
+    },
+    "val": {
+      "original_documents": 1069,
+      "kept_documents": 1046,
+      "duplicates_removed": 23,
+      "blank_removed": 0,
+      "sentences": 5749,
+      "tokens": 132856
+    },
+    "test": {
+      "original_documents": 1069,
+      "kept_documents": 1042,
+      "duplicates_removed": 27,
+      "blank_removed": 0,
+      "sentences": 5907,
+      "tokens": 135637
+    }
+  },
+  "vocabulary_size": 9223,
+  "min_count": 5,
+  "scored_positions": "all tokens with at least three preceding tokens in same sentence",
+  "validation_targets": 115822,
+  "test_targets": 118130,
+  "models": [
+    {
+      "order": 1,
+      "parameter_name": "alpha",
+      "grid": [
+        {
+          "parameter": 0.1,
+          "validation_perplexity": 546.5176948024342
+        },
+        {
+          "parameter": 0.3,
+          "validation_perplexity": 546.6368894053179
+        },
+        {
+          "parameter": 0.5,
+          "validation_perplexity": 546.7665495101567
+        },
+        {
+          "parameter": 0.7,
+          "validation_perplexity": 546.9061218101431
+        },
+        {
+          "parameter": 0.9,
+          "validation_perplexity": 547.0550987489613
+        },
+        {
+          "parameter": 5.0,
+          "validation_perplexity": 551.6183729106732
+        },
+        {
+          "parameter": 10.0,
+          "validation_perplexity": 559.4851456202362
+        }
+      ],
+      "selected_parameter": 0.1,
+      "validation_perplexity": 546.5176948024342,
+      "test_perplexity": 544.9015408324262
+    },
+    {
+      "order": 2,
+      "parameter_name": "discount",
+      "grid": [
+        {
+          "parameter": 0.3,
+          "validation_perplexity": 109.27522643831661
+        },
+        {
+          "parameter": 0.5,
+          "validation_perplexity": 104.28316938655026
+        },
+        {
+          "parameter": 0.75,
+          "validation_perplexity": 102.79947263226826
+        },
+        {
+          "parameter": 0.9,
+          "validation_perplexity": 104.54950003713311
+        }
+      ],
+      "selected_parameter": 0.75,
+      "validation_perplexity": 102.79947263226826,
+      "test_perplexity": 102.91884604501512
+    },
+    {
+      "order": 3,
+      "parameter_name": "discount",
+      "grid": [
+        {
+          "parameter": 0.3,
+          "validation_perplexity": 86.83408196608771
+        },
+        {
+          "parameter": 0.5,
+          "validation_perplexity": 73.01654112181173
+        },
+        {
+          "parameter": 0.75,
+          "validation_perplexity": 66.81209190613471
+        },
+        {
+          "parameter": 0.9,
+          "validation_perplexity": 67.64986786015731
+        }
+      ],
+      "selected_parameter": 0.75,
+      "validation_perplexity": 66.81209190613471,
+      "test_perplexity": 66.42519036707567
+    }
+  ],
+  "best_order_by_validation": 3
+}

@@ -1,0 +1,350 @@
+{
+  "dataset": "corrected Reuters splits",
+  "run_scope": "limited pilot",
+  "note": "Pilot metrics use a subset and new train-only embeddings, not the original Google News experiment.",
+  "implementation": "PyTorch frozen Word2Vec feed-forward network",
+  "torch_version": "2.5.1+cpu",
+  "split_audit": {
+    "train": {
+      "original_documents": 8550,
+      "kept_documents": 8465,
+      "duplicates_removed": 85,
+      "blank_removed": 0,
+      "sentences": 46624,
+      "tokens": 1083318
+    },
+    "val": {
+      "original_documents": 1069,
+      "kept_documents": 1046,
+      "duplicates_removed": 23,
+      "blank_removed": 0,
+      "sentences": 5749,
+      "tokens": 132856
+    },
+    "test": {
+      "original_documents": 1069,
+      "kept_documents": 1042,
+      "duplicates_removed": 27,
+      "blank_removed": 0,
+      "sentences": 5907,
+      "tokens": 135637
+    }
+  },
+  "vocabulary_size": 9223,
+  "min_count": 5,
+  "seed": 42,
+  "embedding": {
+    "source": "Word2Vec skip-gram trained only on corrected training split",
+    "dimension": 32,
+    "covered_tokens": 9223,
+    "vocabulary_size": 9223,
+    "zero_vector_oov": 0,
+    "word2vec_epochs": 3,
+    "seed": 42
+  },
+  "targets_per_split": {
+    "train": 6000,
+    "val": 1500,
+    "test": 1500
+  },
+  "scored_positions": "targets with at least three preceding tokens in same sentence; shared subset for context lengths",
+  "epochs_per_candidate": 2,
+  "models": [
+    {
+      "context_length": 1,
+      "hidden_widths": [
+        64,
+        64
+      ],
+      "trials": [
+        {
+          "learning_rate": 0.001,
+          "best_epoch": 2,
+          "best_validation_perplexity": 5446.243125053276,
+          "history": [
+            {
+              "epoch": 1,
+              "train": {
+                "loss": 8.939106129964193,
+                "perplexity": 7624.3788050306175,
+                "accuracy": 0.03716666666666667,
+                "targets": 6000
+              },
+              "validation": {
+                "loss": 8.959266276041667,
+                "perplexity": 7779.647253999621,
+                "accuracy": 0.037333333333333336,
+                "targets": 1500
+              }
+            },
+            {
+              "epoch": 2,
+              "train": {
+                "loss": 8.504530415852864,
+                "perplexity": 4937.085300218473,
+                "accuracy": 0.08616666666666667,
+                "targets": 6000
+              },
+              "validation": {
+                "loss": 8.602681315104167,
+                "perplexity": 5446.243125053276,
+                "accuracy": 0.082,
+                "targets": 1500
+              }
+            }
+          ]
+        },
+        {
+          "learning_rate": 0.003,
+          "best_epoch": 2,
+          "best_validation_perplexity": 1681.3762272245083,
+          "history": [
+            {
+              "epoch": 1,
+              "train": {
+                "loss": 8.448391794840495,
+                "perplexity": 4667.560301803932,
+                "accuracy": 0.09166666666666666,
+                "targets": 6000
+              },
+              "validation": {
+                "loss": 8.52749169921875,
+                "perplexity": 5051.758599728368,
+                "accuracy": 0.08933333333333333,
+                "targets": 1500
+              }
+            },
+            {
+              "epoch": 2,
+              "train": {
+                "loss": 7.053531850179036,
+                "perplexity": 1156.9376659732616,
+                "accuracy": 0.13016666666666668,
+                "targets": 6000
+              },
+              "validation": {
+                "loss": 7.427367919921875,
+                "perplexity": 1681.3762272245083,
+                "accuracy": 0.12666666666666668,
+                "targets": 1500
+              }
+            }
+          ]
+        }
+      ],
+      "selected_lr": 0.003,
+      "best_epoch": 2,
+      "validation": {
+        "loss": 7.427367919921875,
+        "perplexity": 1681.3762272245083,
+        "accuracy": 0.12666666666666668,
+        "targets": 1500
+      },
+      "test": {
+        "loss": 7.512352376302084,
+        "perplexity": 1830.5145410771067,
+        "accuracy": 0.11,
+        "targets": 1500
+      },
+      "model_file": "context_1.pt"
+    },
+    {
+      "context_length": 2,
+      "hidden_widths": [
+        64,
+        64
+      ],
+      "trials": [
+        {
+          "learning_rate": 0.001,
+          "best_epoch": 2,
+          "best_validation_perplexity": 5133.0012227882635,
+          "history": [
+            {
+              "epoch": 1,
+              "train": {
+                "loss": 8.947295756022136,
+                "perplexity": 7687.075999231071,
+                "accuracy": 0.04066666666666666,
+                "targets": 6000
+              },
+              "validation": {
+                "loss": 8.970674072265625,
+                "perplexity": 7868.904028141672,
+                "accuracy": 0.04133333333333333,
+                "targets": 1500
+              }
+            },
+            {
+              "epoch": 2,
+              "train": {
+                "loss": 8.435644938151041,
+                "perplexity": 4608.441171570262,
+                "accuracy": 0.09366666666666666,
+                "targets": 6000
+              },
+              "validation": {
+                "loss": 8.54344580078125,
+                "perplexity": 5133.0012227882635,
+                "accuracy": 0.08266666666666667,
+                "targets": 1500
+              }
+            }
+          ]
+        },
+        {
+          "learning_rate": 0.003,
+          "best_epoch": 2,
+          "best_validation_perplexity": 1602.2888146526604,
+          "history": [
+            {
+              "epoch": 1,
+              "train": {
+                "loss": 8.350178344726562,
+                "perplexity": 4230.93524083708,
+                "accuracy": 0.10816666666666666,
+                "targets": 6000
+              },
+              "validation": {
+                "loss": 8.429360514322918,
+                "perplexity": 4579.57058657508,
+                "accuracy": 0.09933333333333333,
+                "targets": 1500
+              }
+            },
+            {
+              "epoch": 2,
+              "train": {
+                "loss": 7.005451131184896,
+                "perplexity": 1102.6273724170792,
+                "accuracy": 0.13233333333333333,
+                "targets": 6000
+              },
+              "validation": {
+                "loss": 7.379188395182291,
+                "perplexity": 1602.2888146526604,
+                "accuracy": 0.12333333333333334,
+                "targets": 1500
+              }
+            }
+          ]
+        }
+      ],
+      "selected_lr": 0.003,
+      "best_epoch": 2,
+      "validation": {
+        "loss": 7.379188395182291,
+        "perplexity": 1602.2888146526604,
+        "accuracy": 0.12333333333333334,
+        "targets": 1500
+      },
+      "test": {
+        "loss": 7.480868489583333,
+        "perplexity": 1773.7806171564741,
+        "accuracy": 0.11333333333333333,
+        "targets": 1500
+      },
+      "model_file": "context_2.pt"
+    },
+    {
+      "context_length": 3,
+      "hidden_widths": [
+        64,
+        64
+      ],
+      "trials": [
+        {
+          "learning_rate": 0.001,
+          "best_epoch": 2,
+          "best_validation_perplexity": 4705.206626627813,
+          "history": [
+            {
+              "epoch": 1,
+              "train": {
+                "loss": 8.874385223388671,
+                "perplexity": 7146.551583905464,
+                "accuracy": 0.035166666666666666,
+                "targets": 6000
+              },
+              "validation": {
+                "loss": 8.903992919921874,
+                "perplexity": 7361.308048566325,
+                "accuracy": 0.03933333333333333,
+                "targets": 1500
+              }
+            },
+            {
+              "epoch": 2,
+              "train": {
+                "loss": 8.344432240804036,
+                "perplexity": 4206.693561558307,
+                "accuracy": 0.07716666666666666,
+                "targets": 6000
+              },
+              "validation": {
+                "loss": 8.456424967447917,
+                "perplexity": 4705.206626627813,
+                "accuracy": 0.076,
+                "targets": 1500
+              }
+            }
+          ]
+        },
+        {
+          "learning_rate": 0.003,
+          "best_epoch": 2,
+          "best_validation_perplexity": 1597.3939912099013,
+          "history": [
+            {
+              "epoch": 1,
+              "train": {
+                "loss": 8.238224324544271,
+                "perplexity": 3782.817285176835,
+                "accuracy": 0.08583333333333333,
+                "targets": 6000
+              },
+              "validation": {
+                "loss": 8.3257421875,
+                "perplexity": 4128.800415627664,
+                "accuracy": 0.09066666666666667,
+                "targets": 1500
+              }
+            },
+            {
+              "epoch": 2,
+              "train": {
+                "loss": 6.973169982910156,
+                "perplexity": 1067.6016712007688,
+                "accuracy": 0.12766666666666668,
+                "targets": 6000
+              },
+              "validation": {
+                "loss": 7.376128824869792,
+                "perplexity": 1597.3939912099013,
+                "accuracy": 0.12266666666666666,
+                "targets": 1500
+              }
+            }
+          ]
+        }
+      ],
+      "selected_lr": 0.003,
+      "best_epoch": 2,
+      "validation": {
+        "loss": 7.376128824869792,
+        "perplexity": 1597.3939912099013,
+        "accuracy": 0.12266666666666666,
+        "targets": 1500
+      },
+      "test": {
+        "loss": 7.471823567708333,
+        "perplexity": 1757.8092488257682,
+        "accuracy": 0.11133333333333334,
+        "targets": 1500
+      },
+      "model_file": "context_3.pt"
+    }
+  ],
+  "selected_context_length": 3,
+  "selected_model_file": "context_3.pt"
+}

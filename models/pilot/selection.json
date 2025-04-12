@@ -1,0 +1,11 @@
+{
+  "context_length": 3,
+  "hidden_widths": [
+    64,
+    64
+  ],
+  "embedding_dimension": 32,
+  "model_file": "context_3.pt",
+  "vocabulary_file": "vocabulary.json",
+  "run_scope": "limited pilot"
+}
