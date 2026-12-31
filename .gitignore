@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments / Jupyter
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# IDE / OS / private configuration
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+
+# Local datasets, pretrained vectors, and generated runs
+data/reuters/
+data/datasets.zip
+data/embeddings/
+models/local/
+results/runs/
